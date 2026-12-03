@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal — Tela inicial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none !important}
+body{margin:0;background:#FFFFFF}
+a{color:#33820D}a:hover{color:#0B4A1F}
+.gcard{transition:background-color .15s, transform .15s}
+.gcard:hover{background-color:#EEF1EB !important;transform:translateY(-1px)}
+.chip:hover{color:#33820D !important;text-decoration:underline !important}
+.gcard:focus-visible,.chip:focus-visible,.btn:focus-visible,input:focus-visible{outline:2px solid #33820D;outline-offset:2px}
+input:focus{border-color:#33820D !important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div style="min-height: 100vh; background: #FFFFFF; font-family: Nunito, system-ui, sans-serif; color: #323C32">
+
+<div style="background: #323C32">
+<div style="max-width: 1040px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; height: 28px; display: flex; align-items: center; gap: 16px; font-size: 12px; font-weight: 600; color: #FFFFFF">
+<span>[Cooperativa]</span><span style="color: #D7E6C8">·</span><span>Portal interno</span>
+</div>
+</div>
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #EFEFEF">
+<div style="max-width: 1040px; margin: 0 auto; padding: 0 24px; box-sizing: border-box; height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<div style="display: flex; align-items: center; gap: 14px">
+<div style="height: 36px; padding: 0 12px; border-radius: 8px; border: 1px dashed #AAAAAA; color: #5A645A; display: flex; align-items: center; font-size: 12px; font-weight: 700">[LOGO]</div>
+<span style="font-family: 'Exo 2', sans-serif; font-weight: 500; font-size: 20px; color: #323C32">Portal</span>
+</div>
+<div style="display: flex; align-items: center; gap: 8px">
+<button class="btn" aria-label="Notificações" style="position: relative; width: 44px; height: 44px; border: 0; background: transparent; border-radius: 8px; color: #323C32; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>
+<span style="position: absolute; top: 10px; right: 11px; width: 8px; height: 8px; border-radius: 50%; background: #AA003C; border: 2px solid #FFFFFF"></span>
+</button>
+<button class="btn" aria-label="Menu do usuário" style="height: 48px; border: 1px solid #33820D; background: #FFFFFF; border-radius: 8px; display: flex; align-items: center; gap: 10px; padding: 0 16px 0 8px; cursor: pointer; font-family: inherit; color: #33820D">
+<span style="width: 32px; height: 32px; border-radius: 50%; background: #ECF6E7; color: #33820D; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">RS</span>
+<span style="font-size: 16px; font-weight: 700">Rafael</span>
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+</button>
+</div>
+</div>
+</header>
+
+<main style="max-width: 1040px; margin: 0 auto; padding: 48px 24px 64px; display: flex; flex-direction: column; gap: 48px; box-sizing: border-box">
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div>
+<h1 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 44px; font-weight: 500; line-height: 1.15; color: #323C32">Bom dia, Rafael</h1>
+<p style="margin: 8px 0 0; font-size: 16px; color: #5A645A">Você tem acesso a 9 sistemas. 2 precisam da sua atenção.</p>
+</div>
+<div style="position: relative; max-width: 560px">
+<label for="busca" class="sr">Buscar sistema</label>
+<span style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: #5A645A; display: flex">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+</span>
+<input id="busca" type="search" placeholder="Buscar sistema ou tela…" style="width: 100%; box-sizing: border-box; height: 52px; padding: 0 76px 0 46px; border: 1px solid #AAAAAA; border-radius: 8px; background: #FFFFFF; font-family: inherit; font-size: 16px; color: #323C32; outline: none">
+<kbd style="position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-family: inherit; font-size: 12px; font-weight: 700; color: #5A645A; background: #F8F9F7; border: 1px solid #EFEFEF; border-radius: 6px; padding: 3px 8px">Ctrl K</kbd>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; color: #5A645A; margin-right: 2px">Recentes:</span>
+<a href="#" class="chip" style="display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 6px; border-radius: 6px; text-decoration: none; color: #5A645A; font-size: 14px; font-weight: 600"><span style="color: #5A645A; display: flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg></span>Crédito<span style="font-weight: 400; color: #5A645A; font-size: 13px">· há 10 min</span></a>
+<a href="#" class="chip" style="display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 6px; border-radius: 6px; text-decoration: none; color: #5A645A; font-size: 14px; font-weight: 600"><span style="color: #5A645A; display: flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M10 6h4M10 10h4M10 14h4M10 18h4"></path></svg></span>ADM<span style="font-weight: 400; color: #5A645A; font-size: 13px">· ontem</span></a>
+<a href="#" class="chip" style="display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 6px; border-radius: 6px; text-decoration: none; color: #5A645A; font-size: 14px; font-weight: 600"><span style="color: #5A645A; display: flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"></path><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path></svg></span>Marketing<span style="font-weight: 400; color: #5A645A; font-size: 13px">· há 3 dias</span></a>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div>
+<h2 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 28px; font-weight: 400; color: #323C32">Seus sistemas</h2>
+<p style="margin: 4px 0 0; font-size: 14px; color: #5A645A">Acesse os sistemas liberados para o seu perfil</p>
+</div>
+<div role="group" aria-label="Filtrar sistemas por área" style="display: flex; gap: 4px; padding: 4px; background: #F8F9F7; border-radius: 8px">
+<button class="btn" type="button" data-tab="todos" aria-pressed="false" style="height: 44px; padding: 0 18px; border: 0; border-radius: 6px; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px">Todos <span style="font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 999px" data-count="todos"></span></button>
+<button class="btn" type="button" data-tab="executivo" aria-pressed="false" style="height: 44px; padding: 0 18px; border: 0; border-radius: 6px; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px">Executivo <span style="font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 999px" data-count="executivo"></span></button>
+<button class="btn" type="button" data-tab="operacoes" aria-pressed="false" style="height: 44px; padding: 0 18px; border: 0; border-radius: 6px; font-family: inherit; font-size: 14px; font-weight: 700; cursor: pointer; display: flex; align-items: center; gap: 8px">Operações <span style="font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 999px" data-count="operacoes"></span></button>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 24px">
+
+<a data-sys="credito" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg></span>
+<span style="font-size: 12px; font-weight: 700; color: #FFFFFF; background: #33820D; border-radius: 999px; padding: 4px 10px">3 pendências</span>
+</div>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Crédito</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Propostas, limites e contratos.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="negocios" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg></span>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Negócios</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Produtos, metas e acompanhamento comercial.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="marketing" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"></path><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path></svg></span>
+<span style="font-size: 12px; font-weight: 700; color: #323C32; background: #FFEB98; border-radius: 999px; padding: 4px 10px">Novo</span>
+</div>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Marketing</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Campanhas, materiais e aprovações.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="adm" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4M10 10h4M10 14h4M10 18h4"></path></svg></span>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">ADM</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Cadastros, usuários e configurações.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="pessoas" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Pessoas e Cultura</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Colaboradores, férias e documentos.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="juridico" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg></span>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Jurídico</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Contratos, processos e pareceres.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="controles" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Controles Internos</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Auditorias, riscos e conformidade.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<a data-sys="contas" href="#" class="gcard" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; text-decoration: none; color: #323C32">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #ECF6E7; color: #33820D; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><circle cx="9" cy="10" r="2"></circle><path d="M15 8h2M15 12h2M7 16h10"></path></svg></span>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400">Contas e Cadastro</h3><p style="margin: 4px 0 0; font-size: 14px; color: #5A645A; line-height: 1.45">Abertura de contas e cadastro de associados.</p></div>
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; color: #33820D">Acessar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></span>
+</a>
+<div data-sys="ti" aria-disabled="true" style="display: flex; flex-direction: column; gap: 16px; padding: 20px; background: #F8F9F7; border-radius: 8px; color: #5A645A; cursor: not-allowed">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px">
+<span style="width: 40px; height: 40px; border-radius: 8px; background: #EFEFEF; color: #5A645A; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></span>
+<span style="font-size: 12px; font-weight: 700; color: #AA003C; background: #FBE6ED; border-radius: 999px; padding: 4px 10px">Em manutenção</span>
+</div>
+<div><h3 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 24px; font-weight: 400; color: #5A645A">TI / Suporte</h3><p style="margin: 4px 0 0; font-size: 14px; line-height: 1.45">Chamados, equipamentos e acessos.</p></div>
+<span style="font-size: 14px; font-weight: 700">Volta hoje às [HORÁRIO]</span>
+</div>
+
+</div>
+<div id="sem-resultados" hidden style="padding: 32px; text-align: center; background: #F8F9F7; border-radius: 8px; font-size: 16px; color: #5A645A">Nenhum sistema encontrado para “<span id="termo"></span>”.</div>
+</div>
+
+<aside style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<section style="background: #F8F9F7; border-radius: 8px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 20px; font-weight: 500">Comunicados</h2>
+<div style="display: flex; flex-direction: column; gap: 4px; padding-bottom: 16px; border-bottom: 1px solid #EFEFEF">
+<span style="font-size: 12px; font-weight: 700; color: #33820D">[DATA]</span>
+<span style="font-size: 16px; font-weight: 700">[Título do comunicado]</span>
+<span style="font-size: 14px; color: #5A645A; line-height: 1.45">[Resumo curto do comunicado em uma ou duas linhas.]</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-size: 12px; font-weight: 700; color: #33820D">[DATA]</span>
+<span style="font-size: 16px; font-weight: 700">[Título do comunicado]</span>
+<span style="font-size: 14px; color: #5A645A; line-height: 1.45">[Resumo curto do comunicado em uma ou duas linhas.]</span>
+</div>
+<a href="#" style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; text-decoration: none">Ver todos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a>
+</section>
+<section style="border: 1px solid #D7E6C8; background: #ECF6E7; border-radius: 8px; padding: 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Exo 2', sans-serif; font-size: 20px; font-weight: 500">Falta algum sistema?</h2>
+<p style="margin: 0; font-size: 14px; color: #5A645A; line-height: 1.45">Você só vê os sistemas que tem permissão para acessar.</p>
+<a href="#" style="align-self: flex-start; display: flex; align-items: center; height: 48px; padding: 0 24px; box-sizing: border-box; background: #FFFFFF; border: 1px solid #33820D; border-radius: 8px; text-decoration: none; color: #33820D; font-size: 16px; font-weight: 700">Solicitar acesso</a>
+</section>
+</aside>
+
+</div>
+</section>
+</main>
+</div>
+<script>
+(function () {
+  var systems = {
+    credito:   { area: 'operacoes', terms: 'credito propostas limites contratos' },
+    negocios:  { area: 'executivo', terms: 'negocios produtos metas comercial' },
+    marketing: { area: 'executivo', terms: 'marketing campanhas materiais aprovacoes' },
+    adm:       { area: 'operacoes', terms: 'adm administrativo cadastros usuarios configuracoes' },
+    pessoas:   { area: 'executivo', terms: 'pessoas e cultura rh colaboradores ferias documentos' },
+    juridico:  { area: 'executivo', terms: 'juridico contratos processos pareceres' },
+    controles: { area: 'executivo', terms: 'controles internos auditorias riscos conformidade' },
+    contas:    { area: 'operacoes', terms: 'contas e cadastro abertura associados' },
+    ti:        { area: 'operacoes', terms: 'ti suporte chamados equipamentos acessos' }
+  };
+  var state = { q: '', cat: 'todos' };
+  var input = document.getElementById('busca');
+  var empty = document.getElementById('sem-resultados');
+  var termo = document.getElementById('termo');
+  var tabs = document.querySelectorAll('[data-tab]');
+  var norm = function (x) { return x.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
+
+  var counts = { todos: 0, executivo: 0, operacoes: 0 };
+  Object.keys(systems).forEach(function (k) { counts.todos++; counts[systems[k].area]++; });
+  document.querySelectorAll('[data-count]').forEach(function (el) { el.textContent = counts[el.dataset.count]; });
+
+  function render() {
+    var q = norm(state.q.trim());
+    var visible = 0;
+    Object.keys(systems).forEach(function (k) {
+      var sys = systems[k];
+      var show = (!q || sys.terms.indexOf(q) !== -1) && (state.cat === 'todos' || sys.area === state.cat);
+      document.querySelector('[data-sys="' + k + '"]').hidden = !show;
+      if (show) visible++;
+    });
+    tabs.forEach(function (btn) {
+      var on = btn.dataset.tab === state.cat;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.style.background = on ? '#33820D' : 'transparent';
+      btn.style.color = on ? '#FFFFFF' : '#323C32';
+      var c = btn.querySelector('[data-count]');
+      c.style.background = on ? '#FFFFFF' : '#EFEFEF';
+      c.style.color = on ? '#33820D' : '#5A645A';
+    });
+    termo.textContent = state.q;
+    empty.hidden = visible !== 0;
+  }
+
+  input.addEventListener('input', function () { state.q = input.value; render(); });
+  tabs.forEach(function (btn) {
+    btn.addEventListener('click', function () { state.cat = btn.dataset.tab; render(); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); input.focus(); }
+  });
+  render();
+})();
+</script>
+</body>
+</html>
